@@ -11,8 +11,8 @@ The usage of the Filter API requires three small steps:
 3. Pass the filter to `CardAPI`
 
 For Example:
-    Filter filter = new Filter(); // Step 1
-    filter.byName("Nissa").or("Jace").nextFilter().byConvertedManaCost("5").end(); // Step 2
-    CardAPI.getAllCards(filter); // Step 3
+    `Filter filter = new Filter(); // Step 1`
+    `filter.byName("Nissa").or("Jace").nextFilter().byConvertedManaCost("5").end(); // Step 2`
+    `CardAPI.getAllCards(filter); // Step 3`
 
 ## Implemented filter
