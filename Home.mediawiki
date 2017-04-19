@@ -36,7 +36,7 @@ filter.byName("Nissa").nextFilter().byName("Jace").end();
 // Step 3
 CardAPI.getAllCards(filter);
 </source>
-would produce a <code>FilterAlreadyExistsException</code>.
+would produce a <code>FilterAlreadyExistsException</code>, because the NameFilter occurs twice in this Filter.
 
 == Implemented filter ==
 This section shows which filters are implemented yet and how to use them.
