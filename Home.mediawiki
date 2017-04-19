@@ -21,4 +21,26 @@ filter.byName("Nissa").or("Jace").nextFilter().byConvertedManaCost("5").end();
 // Step 3
 CardAPI.getAllCards(filter);
 </source>
+
+If you start a filter chain, e.g. NameFilter with the <code>byName(name:String)</code> method, you must terminate the chain with either the <code>end()</code> or the <code>nextFilter()</code> method.
+
 == Implemented filter ==
+This section shows which filters are implemented yet and how to use them.
+There are three different types of filters:
+
+# Single value filter, called '''Base-Filter'''
+# List filter, values concatinated with logical ''or'', called '''List-Or-Filter''' 
+# List filter, values concatinated with logical ''and'' or logical ''or'', called '''List-And-Filter'''
+
+The ''List-And-Filter'' can only be applied to a card property which can occur multiple times on one card, e.g. ''color''. 
+
+=== Name Filter ===
+{|
+|'''Type'''
+|''List-Or-Filter''
+|-
+|'''Description'''
+|This Filter queries the API for cards with the given Name(s).
+|}
+
+
