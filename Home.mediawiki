@@ -22,7 +22,7 @@ filter.byName("Nissa").or("Jace").nextFilter().byConvertedManaCost("5").end();
 CardAPI.getAllCards(filter);
 </source>
 
-If you start a filter chain, e.g. NameFilter with the <code>byName(name:String)</code> method, you must terminate the chain with either the <code>end()</code> or the <code>nextFilter()</code> method.
+If you start a Filter chain, e.g. NameFilter with the <code>byName(name:String)</code> method, you must terminate the chain with either the <code>end()</code> or the <code>nextFilter()</code> method.
 
 It is not allowed to use a certain Filter multiple times. If you do so, a <code>FilterAlreadyExistsException</code>.
 For Example,
@@ -57,6 +57,16 @@ The ''List-And-Filter'' can only be applied to a card property which can occur m
 |This Filter queries the API for cards with the given Name(s).
 |}
 
-
+==== Usage ====
+{|
+!Method
+!Description
+|-
+|<code>NameFilter byName(name:string)</code>
+|Starts a new NameFilter chain and adds the given ''name'' to it.
+|-
+|<code>AbstractListOrFilter or(name:string)</code>
+|Adds the ''name'' to the NameFilter chain.
+|}
 
 
