@@ -24,6 +24,20 @@ CardAPI.getAllCards(filter);
 
 If you start a filter chain, e.g. NameFilter with the <code>byName(name:String)</code> method, you must terminate the chain with either the <code>end()</code> or the <code>nextFilter()</code> method.
 
+It is not allowed to use a certain Filter multiple times. If you do so, a <code>FilterAlreadyExistsException</code>.
+For Example,
+<source lang="java">
+// Step 1
+Filter filter = new Filter(); 
+
+// Step 2
+filter.byName("Nissa").nextFilter().byName("Jace").end();
+
+// Step 3
+CardAPI.getAllCards(filter);
+</source>
+would produce a <code>FilterAlreadyExistsException</code>.
+
 == Implemented filter ==
 This section shows which filters are implemented yet and how to use them.
 There are three different types of filters:
