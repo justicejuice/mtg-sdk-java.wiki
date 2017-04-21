@@ -87,4 +87,37 @@ The ''List-And-Filter'' can only be applied to a card property which can occur m
 |Creates a ConvertedManaCostFilter and adds the given ''manaCost'' to it.
 |}
 
+=== Layout Filter ===
+{|
+|'''Type'''
+|''List-Or-Filter''
+|-
+|'''Description'''
+|This Filter queries the API for cards with the given Layout(s).
+|}
+
+==== Usage ====
+{|
+!Method
+!Description
+|-
+|<code>LayoutFilter byName(layout:Layout)</code>
+|Starts a new LayoutFilter chain and adds the given ''layout'' to it.
+|-
+|<code>AbstractListOrFilter or(layout:Layout)</code>
+|Adds the ''layout'' to the LayoutFilter chain.
+|-
+|Currently supported Filter
+|*NORMAL
+*SPLIT
+*FLIP
+*DOUBLE_FACED
+*TOKEN
+*PLANE
+*SCHEME
+*PHENOMENON
+*LEVELER
+*VANGUARD
+|}
+
 
