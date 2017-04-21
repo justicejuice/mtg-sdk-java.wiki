@@ -69,4 +69,22 @@ The ''List-And-Filter'' can only be applied to a card property which can occur m
 |Adds the ''name'' to the NameFilter chain.
 |}
 
+=== Converted Manacost Filter ===
+{|
+|'''Type'''
+|''Base-Filter''
+|-
+|'''Description'''
+|This Filter queries the API for cards with the given Manacost.
+|}
+
+==== Usage ====
+{|
+!Method
+!Description
+|-
+|<code>ConvertedManaCostFilter byConvertedManaCost(manaCost:string)</code>
+|Creates a ConvertedManaCostFilter and adds the given ''manaCost'' to it.
+|}
+
 
