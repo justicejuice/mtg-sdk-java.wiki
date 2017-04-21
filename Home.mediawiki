@@ -107,7 +107,7 @@ The ''List-And-Filter'' can only be applied to a card property which can occur m
 |<code>AbstractListOrFilter or(layout:Layout)</code>
 |Adds the ''layout'' to the LayoutFilter chain.
 |-
-|Currently supported Filter
+|Currently supported Layout
 |*NORMAL
 *SPLIT
 *FLIP
